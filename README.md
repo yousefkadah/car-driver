@@ -1,6 +1,6 @@
-# Car Driver
+# Arab48 Cars
 
-Help and privacy pages for the game Car Driver: Drive Your City.
+Help and privacy pages for the game Arab48 Cars.
 
 - Help: https://yousefkadah.github.io/car-driver/
 - Privacy policy: https://yousefkadah.github.io/car-driver/privacy.html
